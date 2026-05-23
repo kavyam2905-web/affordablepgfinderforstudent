@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affordable PG & Hostel for Students & Professionals</title>
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader Screen -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Dark Mode & Scroll to Top Buttons -->
+    <div class="floating-controls">
+        <button id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+        <button id="scroll-top" aria-label="Scroll to Top"><i class="fas fa-arrow-up"></i></button>
+    </div>
+
+    <!-- Floating SOS Emergency Button -->
+    <button id="sos-btn" class="sos-pulse" aria-label="Emergency SOS"><i class="fas fa-ambulance"></i> SOS</button>
+
+    <!-- SOS Modal -->
+    <div id="sos-modal" class="modal-overlay">
+        <div class="modal-content glass">
+            <button class="close-modal" id="close-sos">&times;</button>
+            <h3 class="text-danger"><i class="fas fa-exclamation-triangle"></i> Emergency Contact Helpline</h3>
+            <p>Immediate helpline numbers available 24/7 across Bangalore:</p>
+            <div class="sos-grid">
+                <div class="sos-card"><span class="sos-label">Police</span><a href="tel:100" class="sos-num">100</a></div>
+                <div class="sos-card"><span class="sos-label">Ambulance</span><a href="tel:108" class="sos-num">108</a></div>
+                <div class="sos-card"><span class="sos-label">Women Helpline</span><a href="tel:1091" class="sos-num">1091</a></div>
+                <div class="sos-card"><span class="sos-label">PG Support</span><a href="tel:+919876543210" class="sos-num">+91 98765 43210</a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Responsive Sticky Navigation Bar -->
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="#home" class="nav-logo">
+                <i class="fas fa-building-user text-primary"></i> PG<span>Finder</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#listings" class="nav-link">PG Listings</a></li>
+                <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                <li><a href="#owners" class="nav-link">Owners</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+                <li><a href="#booking" class="nav-link">Booking</a></li>
+                <li><a href="#refund" class="nav-link">Refund</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-container container">
+                <h1 class="hero-title animate-fade">Affordable PG & Hostel for <span id="typing-text" class="text-gradient"></span></h1>
+                <p class="hero-desc animate-fade">Find clean, safe, and highly affordable PGs and hostels across major hubs in Bangalore with direct verified owners, secure online booking, and premium amenities.</p>
+                
+                <!-- Quick Global Search Bar Container -->
+                <div class="search-bar-container glass animate-fade">
+                    <div class="search-field">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="global-search-input" placeholder="Search by PG Name or keyword...">
+                    </div>
+                    <div class="search-field">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <select id="global-location-select">
+                            <option value="">All Bangalore Areas</option>
+                            <option value="Koromangala">Koromangala</option>
+                            <option value="HSR Layout">HSR Layout</option>
+                            <option value="Indiranagar">Indiranagar</option>
+                            <option value="Whitefield">Whitefield</option>
+                            <option value="Electronic City">Electronic City</option>
+                            <option value="Marathahalli">Marathahalli</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <i class="fas fa-indian-rupee-sign"></i>
+                        <select id="global-budget-select">
+                            <option value="">Any Budget</option>
+                            <option value="6000">Under ₹6,000 / mo</option>
+                            <option value="8000">Under ₹8,000 / mo</option>
+                            <option value="10500">Under ₹10,500 / mo</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" id="hero-search-btn">Find Your Stay</button>
+                </div>
+
+                <!-- Animated Statistics Widget -->
+                <div class="stats-grid container animate-fade">
+                    <div class="stat-card glass">
+                        <h3 class="counter" data-target="45">0</h3>
+                        <p>Total Premium PGs</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <h3 class="counter" data-target="380">0</h3>
+                        <p>Verified Rooms</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <h3 class="counter" data-target="2400">0</h3>
+                        <p>Happy Residents</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <h3 class="counter" data-target="12">0</h3>
+                        <p>Bangalore Hubs Covered</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic PG Listings Marketplace Section -->
+        <section id="listings" class="section-padding bg-light scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Verified PG Listings</h2>
+                    <p>Filter through our premium, low-cost options tailored specifically for students and professionals.</p>
+                </div>
+                
+                <!-- Advanced Interactive Filter Architecture -->
+                <div class="filter-wrapper glass">
+                    <div class="filter-grid">
+                        <div class="filter-group">
+                            <label for="filter-sharing"><i class="fas fa-users"></i> Sharing Model</label>
+                            <select id="filter-sharing">
+                                <option value="">All Room Types</option>
+                                <option value="Single">Single Sharing</option>
+                                <option value="Double">Double Sharing</option>
+                                <option value="Triple">Triple Sharing</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filter-type"><i class="fas fa-venus-mars"></i> Category</label>
+                            <select id="filter-type">
+                                <option value="">All Categories</option>
+                                <option value="Boys">Boys Only</option>
+                                <option value="Girls">Girls Only</option>
+                                <option value="Co-ed">Co-ed</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filter-ac"><i class="fas fa-snowflake"></i> Air Conditioning</label>
+                            <select id="filter-ac">
+                                <option value="">AC & Non-AC</option>
+                                <option value="AC">AC Rooms</option>
+                                <option value="Non-AC">Non-AC Rooms</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filter-sort"><i class="fas fa-sort"></i> Sort Price</label>
+                            <select id="filter-sort">
+                                <option value="">Default Sort</option>
+                                <option value="low">Low to High</option>
+                                <option value="high">High to Low</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Cards Rendering Target -->
+                <div id="pg-cards-container" class="cards-grid">
+                    <!-- JavaScript dynamically mounts listings here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Room Standard Matrix Section -->
+        <section id="rooms" class="section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Room Variations & Sharing Structures</h2>
+                    <p>Choose the exact living setup that perfectly coordinates with your budget and lifestyle requirements.</p>
+                </div>
+                <div class="cards-grid" id="room-matrix-grid">
+                    <!-- Populated dynamically via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Owners Operations & Management Section -->
+        <section id="owners" class="section-padding bg-light scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Verified Property Owners</h2>
+                    <p>Connect with professional hospitality hosts committed to premium standards of maintenance and residency comfort.</p>
+                </div>
+                <div class="cards-grid" id="owners-grid">
+                    <!-- Populated dynamically via JS -->
+                </div>
+
+                <!-- OWNER UPLOAD COMPONENT: Real-time dynamic website enhancement feature -->
+                <div class="owner-upload-box glass text-center">
+                    <h3>Are you a Property Owner in Bangalore?</h3>
+                    <p>Instantly publish your rooms and find verified tenants through our real-time dynamic dashboard onboarding pipeline.</p>
+                    <button class="btn btn-secondary" id="open-onboard-form-btn"><i class="fas fa-plus-circle"></i> List Your PG Room Here</button>
+                </div>
+
+                <!-- Onboarding Popup Modal Overlay -->
+                <div id="onboard-modal" class="modal-overlay">
+                    <div class="modal-content glass">
+                        <button class="close-modal" id="close-onboard">&times;</button>
+                        <h3><i class="fas fa-home text-primary"></i> Add Your PG Property Listing</h3>
+                        <form id="onboard-pg-form" class="styled-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="owner-input-name">PG / Property Brand Name *</label>
+                                    <input type="text" id="owner-input-name" required placeholder="e.g., StayAbode Premium Hub">
+                                </div>
+                                <div class="form-group">
+                                    <label for="owner-input-location">Bangalore Micro-market Location *</label>
+                                    <select id="owner-input-location" required>
+                                        <option value="Koromangala">Koromangala</option>
+                                        <option value="HSR Layout">HSR Layout</option>
+                                        <option value="Indiranagar">Indiranagar</option>
+                                        <option value="Whitefield">Whitefield</option>
+                                        <option value="Electronic City">Electronic City</option>
+                                        <option value="Marathahalli">Marathahalli</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="owner-input-price">Monthly Rent Price (₹5000 - ₹10500) *</label>
+                                    <input type="number" id="owner-input-price" min="5000" max="10500" required placeholder="8500">
+                                </div>
+                                <div class="form-group">
+                                    <label for="owner-input-deposit">Security Deposit *</label>
+                                    <input type="number" id="owner-input-deposit" required placeholder="15000">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="owner-input-sharing">Sharing Index *</label>
+                                    <select id="owner-input-sharing" required>
+                                        <option value="Single">Single Sharing</option>
+                                        <option value="Double">Double Sharing</option>
+                                        <option value="Triple">Triple Sharing</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="owner-input-category">Demographic Access Type *</label>
+                                    <select id="owner-input-category" required>
+                                        <option value="Boys">Boys Only</option>
+                                        <option value="Girls">Girls Only</option>
+                                        <option value="Co-ed">Co-ed</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="owner-input-ac">HVAC Status *</label>
+                                    <select id="owner-input-ac" required>
+                                        <option value="AC">Air Conditioned (AC)</option>
+                                        <option value="Non-AC">Non-AC Room Standard</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="owner-input-file">Upload Room Image Asset *</label>
+                                    <input type="file" id="owner-input-file" accept="image/*" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 mt-2">Inject Property Card into Live System</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Mapping Hub & Metro Connectivity Infrastructure -->
+        <section id="location" class="section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Bangalore Proximity Mapping Matrix</h2>
+                    <p>Locate stays located immediately adjacent to major Namma Metro Transit stations, massive IT corridors, and top universities.</p>
+                </div>
+                <div class="location-hub-layout">
+                    <div class="location-search-panel glass">
+                        <h4>Filter Urban Hub Proximities</h4>
+                        <div class="form-group">
+                            <label><i class="fas fa-subway"></i> Filter near Namma Metro Stations</label>
+                            <select id="map-metro-filter">
+                                <option value="all">Display All Systems</option>
+                                <option value="purple">Purple Line Nodes (Indiranagar, Whitefield)</option>
+                                <option value="green">Green Line Nodes (Banashankari, Majestic)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-briefcase"></i> Proximity to IT Parks & Institutions</label>
+                            <select id="map-it-filter">
+                                <option value="all">All Ecosystems</option>
+                                <option value="tech">Manyata, Prestige Tech Park, ECOSPACE</option>
+                                <option value="edu">Christ University, Jain University, PES University</option>
+                            </select>
+                        </div>
+                        <div class="location-notices">
+                            <div class="notice-item"><i class="fas fa-walking text-primary"></i> <span>All listing selections are curated under a 10-minute walk parameter to the nearest transport hub.</span></div>
+                        </div>
+                    </div>
+                    <div class="map-render-frame glass">
+                        <!-- Standard embedded map initialized to central operational hub (Bangalore Corporation) -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!10m2!1m3!1d15551.114344422997!2d77.5945627!3d12.9715987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Online Booking & Secure Invoice Generation Engine -->
+        <section id="booking" class="section-padding bg-light scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Instant Secure Reservation Hub</h2>
+                    <p>Lock down your chosen room instantly. Complete the secure onboarding form to access the operational demo sandbox environment.</p>
+                </div>
+                <div class="booking-system-wrapper">
+                    <div class="booking-form-panel glass">
+                        <h3><i class="fas fa-file-signature text-primary"></i> Tenant Onboarding Details</h3>
+                        <form id="reservation-form" class="styled-form">
+                            <div class="form-group">
+                                <label for="book-name">Full Name *</label>
+                                <input type="text" id="book-name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="book-email">Email Address *</label>
+                                    <input type="email" id="book-email" required placeholder="johndoe@gmail.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="book-phone">Phone Identification *</label>
+                                    <input type="tel" id="book-phone" required placeholder="9876543210">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="book-pg-select">Select Target Property *</label>
+                                    <select id="book-pg-select" required>
+                                        <!-- Mounted dynamically via system listings array state -->
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="book-sharing-select">Room Category Matrix *</label>
+                                    <select id="book-sharing-select" required>
+                                        <option value="Single" data-factor="1">Single Sharing Standards</option>
+                                        <option value="Double" data-factor="0.75">Double Sharing Standards</option>
+                                        <option value="Triple" data-factor="0.55">Triple Sharing Standards</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="book-date">Check-in Intended Date *</label>
+                                    <input type="date" id="book-date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="book-duration">Duration Matrix Scale (Months) *</label>
+                                    <input type="number" id="book-duration" min="1" max="12" value="1" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 mt-2">Initialize Payment Protocol Sandbox</button>
+                        </form>
+                    </div>
+
+                    <!-- Dynamic Ledger Calculations Display -->
+                    <div class="booking-summary-panel glass" id="booking-live-summary">
+                        <h3><i class="fas fa-calculator text-primary"></i> Real-time Pricing Matrix</h3>
+                        <div class="summary-receipt-body">
+                            <div class="receipt-line"><span>Base Rental Component (Estimated)</span><span id="sm-rent">₹0</span></div>
+                            <div class="receipt-line"><span>Security Deposit Component</span><span id="sm-deposit">₹0</span></div>
+                            <div class="receipt-line"><span>Ecosystem Maintenance Levy</span><span id="sm-tax">₹350</span></div>
+                            <hr class="receipt-divider">
+                            <div class="receipt-line gross-total"><span>Aggregate Payable Immediately</span><span id="sm-total" class="text-primary">₹0</span></div>
+                        </div>
+                        <div class="payout-notice-footer">
+                            <i class="fas fa-shield-halved"></i> <span>All payment protocols mapped are simulation-based; zero real capital is transacted.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gateway Modal System -->
+        <div id="payment-modal" class="modal-overlay">
+            <div class="modal-content glass payment-modal-box">
+                <h3><i class="fas fa-credit-card text-gradient"></i> Secured Escrow Gateway Channel</h3>
+                <p class="modal-subtext">Booking ID Context Framework: <span id="payment-booking-id" class="bold text-primary"></span></p>
+                <div class="payment-tabs-layout">
+                    <div class="payment-channels-list">
+                        <button class="pay-method-btn active" data-target="upi-channel"><i class="fas fa-mobile-screen"></i> Instant UPI Applications</button>
+                        <button class="pay-method-btn" data-target="card-channel"><i class="fas fa-credit-card"></i> Plastic Cards Architecture</button>
+                        <button class="pay-method-btn" data-target="net-channel"><i class="fas fa-building"></i> Standard Core Institutional NetBanking</button>
+                    </div>
+                    <div class="payment-windows-display">
+                        <div id="upi-channel" class="payment-view active">
+                            <label>Choose UPI Instrument Partner</label>
+                            <div class="upi-partners-grid">
+                                <label class="upi-partner-card"><input type="radio" name="upi-opt" checked> <span>Google Pay</span></label>
+                                <label class="upi-partner-card"><input type="radio" name="upi-opt"> <span>PhonePe</span></label>
+                                <label class="upi-partner-card"><input type="radio" name="upi-opt"> <span>Paytm Pay Engine</span></label>
+                            </div>
+                            <div class="form-group mt-2">
+                                <label>Provide Virtual Payment Address (VPA)</label>
+                                <input type="text" id="pay-upi-vpa" placeholder="user@okhdfcbank" class="w-100">
+                            </div>
+                        </div>
+                        <div id="card-channel" class="payment-view">
+                            <div class="form-group"><label>16-Digit Primary Account Number</label><input type="text" placeholder="4321 8890 1234 5678" class="w-100"></div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Valid Thru (MM/YY)</label><input type="text" placeholder="12/29"></div>
+                                <div class="form-group"><label>Security Value (CVV)</label><input type="password" placeholder="***"></div>
+                            </div>
+                        </div>
+                        <div id="net-channel" class="payment-view">
+                            <label>Select Institutional Bank Anchor</label>
+                            <select class="w-100 style-input"><option>State Bank of India</option><option>HDFC Bank Core System</option><option>ICICI Corporate Anchor</option></select>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-primary w-100 mt-3" id="execute-payment-btn">Authorize Complete Settlement</button>
+            </div>
+        </div>
+
+        <!-- System Digital Receipt Modal Component -->
+        <div id="receipt-modal" class="modal-overlay">
+            <div class="modal-content glass receipt-box">
+                <div class="receipt-success-banner"><i class="fas fa-check-circle"></i> Transaction Accomplished Successfully</div>
+                <h3>Reservation Master Invoice</h3>
+                <div id="receipt-dynamic-content" class="receipt-sheet"></div>
+                <button class="btn btn-secondary w-100 mt-2" id="close-receipt-btn">Close Matrix View</button>
+            </div>
+        </div>
+
+        <!-- Refund, Deposit Returns & Escrow Tracking Pipeline -->
+        <section id="refund" class="section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Refund Claims & Deposit Redemptions</h2>
+                    <p>Submit refund claims or easily track your capital accounts in real time.</p>
+                </div>
+                <div class="refund-grid-layout">
+                    <form id="refund-submission-form" class="styled-form glass">
+                        <h4>Initiate Refund Protocol</h4>
+                        <div class="form-group"><label for="rf-id">Active Booking ID *</label><input type="text" id="rf-id" required placeholder="BK-9982-XXXX"></div>
+                        <div class="form-group"><label for="rf-name">Registered Full Name *</label><input type="text" id="rf-name" required placeholder="John Doe"></div>
+                        <div class="form-group"><label for="rf-reason">Reason for Early Departure / Cancellation *</label><textarea id="rf-reason" required placeholder="State exact structural grounds..."></textarea></div>
+                        <div class="form-group"><label for="rf-vpa">Settlement Destination Address (UPI ID) *</label><input type="text" id="rf-vpa" required placeholder="customer@upi"></div>
+                        <button type="submit" class="btn btn-primary w-100">Submit Claim Request</button>
+                    </form>
+                    <div class="refund-tracker-panel glass">
+                        <h4>Real-time Processing Monitor</h4>
+                        <p class="desc-sub">Input a valid Tracking context parameter to check validation levels instantly:</p>
+                        <div class="search-field"><input type="text" id="track-refund-input" placeholder="Enter Booking ID context..."><button class="btn btn-secondary" id="execute-track-btn">Query Status</button></div>
+                        <div class="tracker-visualizer-node id="tracker-node" style="display:none;">
+                            <div class="tracker-steps-line"><div class="track-step active" id="ts-1"><span>Submitted</span></div><div class="track-step" id="ts-2"><span>Processing</span></div><div class="track-step" id="ts-3"><span>Disbursed</span></div></div>
+                            <div class="tracker-report-footer text-center mt-3" id="tracker-msg"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Corporate Operations & Values -->
+        <section id="about" class="section-padding bg-light scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Corporate Architectural Vision</h2>
+                    <p>Disrupting structural accommodation overhead matrices for students and working professionals across India.</p>
+                </div>
+                <div class="about-grid-structure">
+                    <div class="about-card glass"><h5><i class="fas fa-bullseye text-primary"></i> Operational Mission</h5><p>To establish safe, tech-enabled, hyper-affordable urban student spaces eliminating unnecessary real estate intermediary brokerage charges completely.</p></div>
+                    <div class="about-card glass"><h5><i class="fas fa-eye text-primary"></i> Scalability Vision</h5><p>To configure a reliable marketplace framework providing students with zero-deposit options and end-to-end transparent processing.</p></div>
+                    <div class="about-card glass"><h5><i class="fas fa-user-shield text-primary"></i> Structural Safety Safeguards</h5><p>Biometric entry architecture, continuous 24/7 CCTV parameters, on-site structural maintenance guards, and specialized safety networks across all locations.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Support Form Center -->
+        <section id="contact" class="section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Enterprise Support Operations</h2>
+                    <p>Have an inquiry or experiencing a technical issue? Connect directly with our central helpdesk operations.</p>
+                </div>
+                <div class="contact-grid-layout">
+                    <form id="contact-central-form" class="styled-form glass">
+                        <div class="form-group"><label for="ct-name">Name</label><input type="text" id="ct-name" required placeholder="User name"></div>
+                        <div class="form-group"><label for="ct-email">Email Address</label><input type="email" id="ct-email" required placeholder="email@address.com"></div>
+                        <div class="form-group"><label for="ct-msg">Query / Message Context</label><textarea id="ct-msg" required placeholder="Describe your request..."></textarea></div>
+                        <button type="submit" class="btn btn-primary w-100">Transmit Query</button>
+                    </form>
+                    <div class="contact-details-panel glass">
+                        <h4>Central Support Grid</h4>
+                        <p><i class="fas fa-envelope text-primary"></i> support@pgfinderstartup.in</p>
+                        <p><i class="fas fa-phone text-primary"></i> +91 80 4492 0192 (General Lines)</p>
+                        <p><i class="fas fa-building text-primary"></i> Tech Hub Corridor, Phase 3, Outer Ring Road, Bangalore, KA, 560103</p>
+                        <div class="social-channels-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" aria-label="X Twitter"><i class="fab fa-x-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Corporate Footer -->
+    <footer class="corporate-footer">
+        <div class="container footer-grid-layout">
+            <div class="footer-brand-column">
+                <h4>PG<span>Finder</span></h4>
+                <p>The definitive student and corporate professional housing search engine across Bangalore market ecosystems.</p>
+            </div>
+            <div class="footer-links-column">
+                <h5>Navigation Links</h5><ul><li><a href="#home">Home Base</a></li><li><a href="#listings">Marketplace</a></li><li><a href="#rooms">Room Matrix</a></li></ul>
+            </div>
+            <div class="footer-newsletter-column">
+                <h5>Ecosystem Newsletter Updates</h5>
+                <p>Subscribe to receive real-time notifications when prices drop or new properties are added.</p>
+                <form id="newsletter-form" class="newsletter-input-box"><input type="email" required placeholder="youraddress@domain.com"><button type="submit" class="btn btn-primary">Join</button></form>
+            </div>
+        </div>
+        <div class="footer-copyright-row text-center mt-3"><p>&copy; 2026 Affordable PG & Hostel Startup Platform Enterprise. All Rights Reserved context.</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
